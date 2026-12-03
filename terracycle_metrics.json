@@ -1,0 +1,42 @@
+{
+  "biochar_dmrv": {
+    "sample_count": 1260,
+    "biochar_mass_kg": 54.4,
+    "peak_temp_c": 710.1,
+    "minutes_above_650c": 165.0,
+    "quench_minute": 190.0,
+    "h_corg_ratio": 0.34,
+    "annual_biochar_tonnes": 6.53,
+    "annual_co2e_tonnes": 16.32,
+    "credit_eur_per_t_biochar": 381.55,
+    "annual_credit_eur": 2491.0,
+    "payback_months": 6.8,
+    "sha256_prefix": "35cee12b17318372"
+  },
+  "solar_paw": {
+    "volume_l": 5.0,
+    "final_no3_ppm": 320.0,
+    "final_h2o2_ppm": 38.0,
+    "raw_final_ph": 3.18,
+    "buffered_final_ph": 6.28,
+    "pulsed_mj_per_mol_n": 1.7,
+    "energy_wh_per_5l_batch": 12.2,
+    "bom_bench_usd_range": "60-90"
+  },
+  "solar_cdi": {
+    "daily_potable_l": 50.0,
+    "inlet_tds_mg_l": 1500.0,
+    "outlet_tds_mg_l": 300.0,
+    "salt_removed_g_day": 60.0,
+    "activated_carbon_g": 300.0,
+    "cell_voltage_v": 1.2,
+    "water_recovery_pct": 80.0,
+    "brine_reject_l_day": 12.5,
+    "unrecovered_kwh_m3": 0.36,
+    "recovered_kwh_m3": 0.18,
+    "daily_energy_wh": 9.0,
+    "ap_day30_pore_retention_pct": 87.9,
+    "unipolar_day30_pore_retention_pct": 44.5,
+    "bom_usd_range": "55-85"
+  }
+}
